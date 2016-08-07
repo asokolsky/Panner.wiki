@@ -8,7 +8,7 @@ Should be:
 Thus [Teensy](https://www.pjrc.com/teensy/) 3.2 was chosen.
 
 ## Display
-List the options
+List the options for display hardware and display libraries
 
 ## Motors and Motor Controllers
 DC Motors - cheap, low voltage, but noisy
