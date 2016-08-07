@@ -15,5 +15,10 @@ DC Motors - cheap, low voltage, but noisy
 Steppers - fine control, quiet, but require high voltage
 
 ## Power Supply
+External brick power supply.
+Option to power from 18650s
 
 ## Pan Head
+Examples
+* ServoCity [Gear Drive Pan Kit](https://www.servocity.com/gear-drive-pan-kit)
+* [Minimalist Panner](http://blog.m2-photo.com/2015/03/diy-emotimo-turntable.html)
