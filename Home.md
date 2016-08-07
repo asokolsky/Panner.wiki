@@ -5,5 +5,5 @@ Panner will be able to:
 * Execute a program for camera control
 
 Continue reading about 
-* Hardware
+* [Hardware](Hardware)
 * GUI States
