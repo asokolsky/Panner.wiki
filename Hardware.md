@@ -1,5 +1,3 @@
-# Hardware
-
 ## Controller
 Should be:
 * relatively powerful
