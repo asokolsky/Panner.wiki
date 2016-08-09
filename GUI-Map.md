@@ -1,2 +1,76 @@
 This is a state diagram for the GUI.
 ![GUI Map](https://github.com/asokolsky/Panner/blob/master/doc/GUImap.png)
+
+## Screen elements
+
+For consistency sake we have:
+* Screen title bar - has title and common icons, e.g. for wireless connection and battery
+* Screen-specific "client area"
+* At the bottom - labels for soft buttons
+
+Seems that we will need push buttons on left and right and a 5-way switch in the middle.
+
+## Direct Control Screen
+
+```
+Direct Control      
+  Pos:    -123       
+  Speed:   123       
+
+[] [⇆] [Edit]
+```
+[⇆] adjusts pan.<br>
+[Edit] moves into edit screen
+
+
+## Edit Program Screen
+Shows the list of steps.  
+
+```
+Edit
+  Rest:   5       
+  Pan:   -247       
+  ˅
+[Sel] [⇵] [Run]
+```
+[Sel] jumps between the editable step arguments.<br>
+[⇵] adjusts the value for the step argument.<br>
+[Run] Moves into the execute program state.<br>
+˅ and ˄ (0709 and 0708) indicate list continuation.  Thus after few [Sel] the screen will look like:
+
+```
+Edit
+  ˄
+  Rest:   9
+  ˅
+[Sel] [⇵] [Run]
+```
+
+
+## Program Run Screen
+
+### Program Run Screen - Running
+```
+Running
+  Pos:    -123       
+  Speed:   123       
+
+[Pause] [] [Stop]
+```
+[Pause] pauses program execution.  Moves into Paused screen.
+[Stop] moves into Edit screen.
+
+### Program Run Screen - Paused
+```
+Paused
+  Pos:    -123       
+  Speed:   123       
+
+[Run] [] [Stop]
+```
+[Run] resumes paused program execution.  Moves into Running screen.
+[Stop] moves into Edit screen.
+
+Symbols: ←↑↓→
+
+
