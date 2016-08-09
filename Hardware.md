@@ -20,7 +20,8 @@ List the options for display hardware:
 |        |ST7735S	|TFT	|65K	|1.8	|160	|128	|SPI	|n/a	|$4|
 |Nokia 5110 |PCD8544    |LCD	|Mono   |	|84	|48	|SPI	|n/a	|$2|
 
-List of options for display libraries
+List of options for display libraries:
+
 |Library |Display |Hardware support|
 | ------ |:------ |:-------------- |
 |LCD5110_Graph|Mono  |Singular |
