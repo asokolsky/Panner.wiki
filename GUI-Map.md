@@ -10,7 +10,7 @@ For consistency sake we have:
 * Right button changes the screen
 
 ## Controls
-Seems that we will need push buttons on left and right and a 5-way switch or a joystick in the middle.  Middle button push is equivalent to Left button(?)
+Seems that we will need [push buttons](https://www.adafruit.com/products/1119) on left and right and a [5-way switch](https://www.adafruit.com/product/504) or a joystick in the middle.  Middle button push is equivalent to Left button(?)
 
 ## Direct Control Screen
 Offers operator a direct control over camera position.
