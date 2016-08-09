@@ -8,13 +8,7 @@ Should be:
 Thus [Teensy](https://www.pjrc.com/teensy/) 3.2 was chosen.
 
 ## Display
-List the options for display hardware and display libraries
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+List the options for display hardware:
 
 |Brand	|Controller	|Display	|Colors	|Diagonal |Xres	|Yres |Interface |Input	|Paid |
 | ----- |:------------- |:------------- | ----- | ------- | --- | --- | -------- | ---- | --- |
@@ -26,6 +20,16 @@ List the options for display hardware and display libraries
 |        |ST7735S	|TFT	|65K	|1.8	|160	|128	|SPI	|n/a	|$4|
 |Nokia 5110 |PCD8544    |LCD	|Mono   |	|84	|48	|SPI	|n/a	|$2|
 
+List of options for display libraries
+|Library |Display |Hardware support|
+| ------ |:------ |:-------------- |
+|LCD5110_Graph|Mono  |Singular |
+|UTFT	      |Color |Very wide|
+|URTouch      |n/a   |Narrow |
+|u8glib       |Mono  |Very wide|
+|ucglib       |Color |Wide|
+|Adafruit-GFX |Color, Mono|Very Wide|
+|PaulStoffregen/ILI9341_t3|Color|Singular|
 
 
 ## Motors and Motor Controllers
