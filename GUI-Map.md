@@ -6,7 +6,7 @@ For consistency sake we have:
 * Screen title bar - has title and common icons, e.g. for wireless connection and battery
 * Screen-specific "client area"
 * At the bottom - labels for soft buttons
-* Left button does not change the screen
+* Left button (most likely) does not change the screen
 * Right button changes the screen
 
 Seems that we will need push buttons on left and right and a 5-way switch or a joystick in the middle.  Middle button push is equivalent to Left button(?)
