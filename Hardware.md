@@ -15,8 +15,8 @@ List the options for display hardware:
 |Nextion |NX2432T024 	|TFT	|65K	|2.4	|320	|240	|Serial	|Resistive touch |$13 |
 |	 |ST7565R	|       |Mono	|       |128 	|64	|SPI	|n/a	         |$10 |
 |	 |ILI9341	|TFT	|65K?	|2.2	|320	|240	|SPI	|n/a	         |$7 |
-|	 |OLED	        |Mono	|       |1.3	|128	|64	|I2C	|n/a	         |$5|
 |	 |ILI9341	|TFT	|262K/65K|2.4	|320	|240	|SPI	|n/a	         |$9|
+|	 |OLED	        |Mono	|       |1.3	|128	|64	|I2C	|n/a	         |$5|
 |        |ST7735S	|TFT	|65K	|1.8	|160	|128	|SPI	|n/a	|$4|
 |Nokia 5110 |PCD8544    |LCD	|Mono   |	|84	|48	|SPI	|n/a	|$2|
 
@@ -35,8 +35,10 @@ List of options for display libraries:
 ILI9341 seems to be the best choice given an optimized teensy library.
 
 ## Motors and Motor Controllers
-DC Motors - cheap, low voltage, but noisy
-Steppers - fine control, quiet, but require high voltage
+DC Motors - cheap, low voltage, but noisy.  My favorite driver is [TB6612FNG](https://www.pololu.com/product/713) for low cost and efficiency.
+
+Steppers - fine control, quiet, but require high voltage, may not be battery friendly.  I will try to use [TMC2100](http://www.trinamic.com/products/integrated-circuits/stepper-power-driver/tmc2100) for its stealthChop mode.
+
 
 ## Power Supply
 External brick power supply.
