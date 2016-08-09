@@ -32,6 +32,7 @@ List of options for display libraries:
 |Adafruit-GFX |Color, Mono|Very Wide|
 |PaulStoffregen/ILI9341_t3|Color|Singular|
 
+ILI9341 seems to be the best choice given an optimized teensy library.
 
 ## Motors and Motor Controllers
 DC Motors - cheap, low voltage, but noisy
