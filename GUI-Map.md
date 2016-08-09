@@ -38,7 +38,9 @@ Edit - Foobar
 [Sel] jumps between the editable step arguments.<br>
 [⇵] adjusts the value for the step argument.<br>
 [Run] Moves into the execute program state. Also saves the program.<br>
-˅ and ˄ (0709 and 0708) indicate list continuation.  Thus after few [Sel] the screen will look like:
+˅ and ˄ (0709 and 0708 from http://www.scrollseek.com/wd/html_symbols_complete.html) indicate list continuation.  
+
+Thus after few [Sel] the screen will look like:
 
 ```
 Edit
@@ -75,6 +77,8 @@ Paused - Foobar
 [Run] resumes paused program execution.  Moves into Running screen.
 [Stop] moves into Edit screen.
 
-Symbols: ←↑↓→
+Symbols: ←↑↓→ are 8592, 8593, 8595, 8594. ↔ 8596, ↕ 8597, ⇆ 8646, ⇵ 8693, ▶ 9654, ◼ 9724 from http://www.scrollseek.com/wd/html_symbols_complete.html
+
+
 
 
