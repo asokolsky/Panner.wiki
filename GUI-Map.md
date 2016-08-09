@@ -33,9 +33,10 @@ Edit - Foobar
   Rest:   5       
   Pan:   -247       
   ˅
-[Sel] [⇵] [▶]
+[Sel/Ctrl] [⇵] [▶]
 ```
-[Sel] jumps between the editable step arguments.<br>
+[Sel/Ctrl] click jumps between the editable step arguments.<br>
+[Sel/Ctrl] long click jumps to direct control screen.<br>
 [⇵] adjusts the value for the step argument.<br>
 [Run] Moves into the execute program state. Also saves the program.<br>
 ˅ and ˄ (0709 and 0708 from http://www.scrollseek.com/wd/html_symbols_complete.html) indicate list continuation.  
@@ -61,9 +62,9 @@ Running - Foobar
   Pos:    -123       
   Speed:   123       
 
-[Pause] [] [◼]
+[II] [] [◼]
 ```
-[Pause] pauses program execution.  Moves into Paused screen.
+[II] pauses program execution.  Moves into Paused screen.
 [◼] moves into Edit screen.
 
 ### Program Run Screen - Paused
