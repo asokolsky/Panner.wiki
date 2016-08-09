@@ -17,7 +17,7 @@ List the options for display hardware and display libraries
 | zebra stripes | are neat      |    $1 |
 
 |Brand	|Controller	|Display	|Colors	|Diagonal |Xres	|Yres |Interface |Input	|Paid |
-| ----- |:------------- | -------------:| ----- | ------- | --- | --- | -------- | ---- | --- |
+| ----- |:------------- |:------------- | ----- | ------- | --- | --- | -------- | ---- | --- |
 |Nextion |NX2432T024 	|TFT	|65K	|2.4	|320	|240	|Serial	|Resistive touch |$13 |
 |	 |ST7565R	|       |Mono	|       |128 	|64	|SPI	|n/a	         |$10 |
 |	 |ILI9341	|TFT	|65K?	|2.2	|320	|240	|SPI	|n/a	         |$7 |
