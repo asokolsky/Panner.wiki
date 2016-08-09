@@ -5,7 +5,7 @@ Should be:
 * Breadboard friendly
 * Low power draw desired but not mandatory
 
-Thus [Teensy](https://www.pjrc.com/teensy/) 3.2 was chosen.
+Thus [Teensy](https://www.pjrc.com/teensy/) 3.2 was chosen.  Another alternative - Arduino MKR1000.
 
 ## Display
 List the options for display hardware:
