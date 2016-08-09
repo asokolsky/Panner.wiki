@@ -16,6 +16,17 @@ List the options for display hardware and display libraries
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
+|Brand	|Controller	|Display	|Colors	|Diagonal |Xres	|Yres |Interface |Input	|Paid |
+| ----- |:-------------:| -------------:| ----- | ------- | --- | --- | -------- | ---- | --- |
+|Nextion |NX2432T024 	|TFT	|65K	|2.4	|320	|240	|Serial	|Resistive touch |$13 |
+|	 |ST7565R	|       |Mono	|       |128 	|64	|SPI	|n/a	         |$10 |
+|	 |ILI9341	|TFT	|65K?	|2.2	|320	|240	|SPI	|n/a	         |$7 |
+|	 |OLED	        |Mono	|       |1.3	|128	|64	|I2C	|n/a	         |$5|
+|	 |ILI9341	|TFT	|262K/65K|2.4	|320	|240	|SPI	|n/a	         |$9|
+|        |ST7735S	|TFT	|65K	|1.8	|160	|128	|SPI	|n/a	|$4|
+|Nokia 5110 |PCD8544    |LCD	|Mono   |	|84	|48	|SPI	|n/a	|$2|
+
+
 
 ## Motors and Motor Controllers
 DC Motors - cheap, low voltage, but noisy
