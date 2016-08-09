@@ -9,6 +9,7 @@ For consistency sake we have:
 * Left button (most likely) does not change the screen
 * Right button changes the screen
 
+## Controls
 Seems that we will need push buttons on left and right and a 5-way switch or a joystick in the middle.  Middle button push is equivalent to Left button(?)
 
 ## Direct Control Screen
