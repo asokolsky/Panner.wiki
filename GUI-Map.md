@@ -33,7 +33,7 @@ Edit - Foobar
   Rest:   5       
   Pan:   -247       
   ˅
-[Sel] [⇵] [Run]
+[Sel] [⇵] [▶]
 ```
 [Sel] jumps between the editable step arguments.<br>
 [⇵] adjusts the value for the step argument.<br>
@@ -47,7 +47,7 @@ Edit
   ˄
   Rest:   9
   ˅
-[Sel] [⇵] [Run]
+[Sel] [⇵] [▶]
 ```
 
 
@@ -61,10 +61,10 @@ Running - Foobar
   Pos:    -123       
   Speed:   123       
 
-[Pause] [] [Stop]
+[Pause] [] [◼]
 ```
 [Pause] pauses program execution.  Moves into Paused screen.
-[Stop] moves into Edit screen.
+[◼] moves into Edit screen.
 
 ### Program Run Screen - Paused
 ```
@@ -72,12 +72,15 @@ Paused - Foobar
   Pos:    -123       
   Speed:   123       
 
-[Run] [] [Stop]
+[▶] [] [◼]
 ```
-[Run] resumes paused program execution.  Moves into Running screen.
-[Stop] moves into Edit screen.
+[▶] resumes paused program execution.  Moves into Running screen.
+[◼] moves into Edit screen.
 
-Symbols: ←↑↓→ are 8592, 8593, 8595, 8594. ↔ 8596, ↕ 8597, ⇆ 8646, ⇵ 8693, ▶ 9654, ◼ 9724 from http://www.scrollseek.com/wd/html_symbols_complete.html
+Symbols: ←↑↓→ are 8592, 8593, 8595, 8594. ↔ 8596, ↕ 8597, ⇆ 8646, ⇵ 8693, ▶ 9654, ◼ 9724, ▐▐	2x9616 
+
+
+from http://www.scrollseek.com/wd/html_symbols_complete.html
 
 
 
