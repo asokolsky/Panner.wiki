@@ -24,13 +24,13 @@ List of options for display libraries:
 
 |Library |Display |Hardware support|
 | ------ |:------ |:-------------- |
-|LCD5110_Graph|Mono  |Singular |
-|UTFT	      |Color |Very wide|
-|URTouch      |n/a   |Narrow |
-|u8glib       |Mono  |Very wide|
-|ucglib       |Color |Wide|
-|Adafruit-GFX |Color, Mono|Very Wide|
-|PaulStoffregen/ILI9341_t3|Color|Singular|
+|[LCD5110_Graph](http://www.rinkydinkelectronics.com/library.php?id=47)|Mono  |Singular |
+|[UTFT](http://www.rinkydinkelectronics.com/library.php?id=51)|Color |Very wide|
+|[URTouch](http://www.rinkydinkelectronics.com/library.php?id=92)|n/a   |Narrow |
+|[u8glib](https://github.com/olikraus/u8glib) |Mono  |Very wide|
+|[ucglib](https://github.com/olikraus/ucglib) |Color |Wide|
+|[Adafruit-GFX](https://github.com/adafruit/Adafruit-GFX-Library) |Color, Mono|Very Wide|
+|[ILI9341_t3](https://github.com/PaulStoffregen/ILI9341_t3)|Color|Singular|
 
 ILI9341 seems to be the best choice given an optimized teensy library.
 
