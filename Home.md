@@ -1,8 +1,11 @@
 This is a work in progress.
 
 Panner will be able to:
-* Control video camera in real time
-* Execute a program for fully autonomous or remote camera control
+* Offer operator control over the video camera in real time
+* Offer operator a rudimentary editor for a program to be later executed
+* Execute a program edited in a previous step
+* Offer remote control facility
+* Offer remote program editor with facility to upload the program to the panner
 
 Continue reading about 
 * [Hardware](Hardware)
