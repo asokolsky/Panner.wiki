@@ -35,6 +35,7 @@ Just rest doing nothing for this long.
 ### Control Command - WaitForCompletion
 Arguments:
 * duration
+
 Wait for previously issued channel command to complete, then proceed with command interpretation.
 
 ### Control Command - BeginLoop
