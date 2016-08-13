@@ -16,7 +16,7 @@ Command (optional) arguments include
  * speed
  * position
 
-## Commands
+## Commands Reference
 
 ### Channel Command - Pan
 
@@ -42,5 +42,19 @@ Begin the loop of commands until EndLoop command is encountered.
 
 ### Control Command - EndLoop
 Complete the loop started with BeginLoop.
+
+## Example of a Program
+
+A fully automated autonomous panner could execute command like this:
+~~~~
+BeginLoop
+  Rest 5s
+  PanTo -1000
+  WaitForCompletion
+  PanTo 1000
+  WaitForCompletion
+EndLoop
+~~~~
+
 
 
