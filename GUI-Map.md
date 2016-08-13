@@ -23,7 +23,7 @@ Direct Control
 [] [⇆] [Edit]
 ```
 [⇆] adjusts pan.<br>
-[Edit] moves into edit screen
+[Edit] moves into a program edit screen
 
 
 ## Edit Program Screen
