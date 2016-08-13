@@ -1,5 +1,5 @@
 ## Architecture
-At the core is a command _interpreter_.  _Commands_ come from RAM today.  Later they will be serialized from serial port or file or from a remote location.
+At the core is a command _interpreter_.  _Commands_ come from RAM today.  Later they will be serialized from file or serial port or from a remote location.
 Interpreter operates on multiple _channels_.  Example of channels:
 * Pan
 * Tilt
@@ -7,7 +7,7 @@ Interpreter operates on multiple _channels_.  Example of channels:
 * Focus
 * Shutter, etc
 
-Interpreter is non=blocking meaning that it does not wait for the command to be completed before the next command is executed.
+Interpreter is non-blocking meaning that it does not wait for the command to be completed before the next command is executed.
 
 Thus there are commands operating on channels and _control_ commands.
 
@@ -30,11 +30,17 @@ Arguments:
 Arguments:
 * duration
 
+Just rest doing nothing for this long.
 
 ### Control Command - WaitForCompletion
+Arguments:
+* duration
+Wait for previously issued channel command to complete, then proceed with command interpretation.
 
 ### Control Command - BeginLoop
+Begin the loop of commands until EndLoop command is encountered.
 
 ### Control Command - EndLoop
+Complete the loop started with BeginLoop.
 
 
