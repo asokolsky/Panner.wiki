@@ -1,9 +1,40 @@
 ## Architecture
-At the core is a command _interpreter_.  _Commands_ come from RAM today.  Later from serial port or file or from a remote location.
+At the core is a command _interpreter_.  _Commands_ come from RAM today.  Later they will be serialized from serial port or file or from a remote location.
 Interpreter operates on multiple _channels_.  Example of channels:
 * Pan
 * Tilt
 * Zoom
-* Focus, etc
+* Focus
+* Shutter, etc
+
+Interpreter is non=blocking meaning that it does not wait for the command to be completed before the next command is executed.
+
+Thus there are commands operating on channels and _control_ commands.
+
+Command (optional) arguments include
+ * duration
+ * speed
+ * position
 
 ## Commands
+
+### Channel Command - Pan
+
+Starts Pan to an absolute (or relative?) position.<br>
+Arguments:
+* Position
+* Speed?
+
+
+### Control Command - Rest
+Arguments:
+* duration
+
+
+### Control Command - WaitForCompletion
+
+### Control Command - BeginLoop
+
+### Control Command - EndLoop
+
+
