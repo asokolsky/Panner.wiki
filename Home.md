@@ -10,3 +10,4 @@ Panner will be able to:
 Continue reading about 
 * [Hardware](Hardware)
 * [GUI Map](GUI-Map)
+* [Software](Software)
