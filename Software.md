@@ -16,6 +16,15 @@ Command (optional) arguments include
  * speed
  * position
 
+## Dependencies
+The following libraries are used:
+ * AccelStepper for intelligent control of the stepper motor
+ * ILI9341_t3 to communicate with the display
+ * ILI9341_fonts for fonts
+
+Kudos and my gratitude to the authors of the above libraries.
+
+
 ## Commands Reference
 
 ### Channel Command - Pan
