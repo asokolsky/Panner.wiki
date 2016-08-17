@@ -19,7 +19,7 @@ Command (optional) arguments include
 ## Dependencies
 The following libraries are used:
  * AccelStepper for intelligent control of the stepper motor
- * ILI9341_t3 to communicate with the display
+ * ILI9341_t3 to communicate with the display - for better performance and APIs I use [blackketter's fork](https://github.com/blackketter/ILI9341_t3) of this library.
  * ILI9341_fonts for fonts
 
 Kudos and my gratitude to the authors of the above libraries.
