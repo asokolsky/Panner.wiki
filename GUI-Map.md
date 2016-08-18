@@ -20,8 +20,9 @@ Direct Control
   Pos:    -123       
   Speed:   123       
 
-[] [⇆] [Edit]
+[i] [⇆] [Edit]
 ```
+[i] displays about info.<br>
 [⇆] adjusts pan.<br>
 [Edit] moves into a program edit screen
 
