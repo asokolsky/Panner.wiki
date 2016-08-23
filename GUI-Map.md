@@ -2,15 +2,15 @@ This is a state diagram for the GUI.
 ![GUI Map](https://github.com/asokolsky/Panner/blob/master/doc/GUImap.png)
 
 ## Screen elements
-For consistency sake we have:
-* Screen title bar - has title and common icons, e.g. for wireless connection and battery
+For consistency sake every screen has:
+* Title bar - with title and common icons, e.g. for wireless connection and battery status
 * Screen-specific "client area"
 * At the bottom - labels for soft buttons
 * Left button (most likely) does not change the screen
 * Right button changes the screen
 
 ## Controls
-Seems that we will need [push buttons](https://www.adafruit.com/products/1119) on left and right and a [5-way switch](https://www.adafruit.com/product/504) or a joystick in the middle.  Middle button push is equivalent to Left button(?)
+Seems that we will need [push buttons](https://www.adafruit.com/products/1119) on left and right and a [5-way switch](https://www.adafruit.com/product/504) or a joystick in the middle.
 
 ## Direct Control Screen
 Offers operator a direct control over camera position.
@@ -23,7 +23,7 @@ Direct Control
 [i] [⇆] [Edit]
 ```
 [i] displays about info.<br>
-[⇆] adjusts pan.<br>
+[⇆] adjusts pan. Center click allows to drop a waypoint.<br> 
 [Edit] moves into a program edit screen
 
 
