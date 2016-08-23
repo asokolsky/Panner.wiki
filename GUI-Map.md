@@ -31,9 +31,9 @@ Drop wpoints by middle click.
 Lists the way-points. Allows user to select the way-point, move the camera to a corresponding position.  Allows user to remove a way-point.
 ```
 WayPoints      
-  WP1:   -123       
- >WP2:   123       
-  WP3:   123       
+  A:   -123       
+ >B:   123       
+  C:   123       
 
 [Del/Ctrl] [↑◆↓] [Edit]
 ```
@@ -55,8 +55,8 @@ Edit - Foobar
   ˅
 [Sel/WPoints] [⇵] [▶]
 ```
-[Sel/Ctrl] click jumps between the editable step arguments.<br>
-[Sel/Ctrl] long click jumps to direct control screen.<br>
+[Sel] click jumps between the editable step arguments.<br>
+[WPoints] long click jumps to way-points screen.<br>
 [⇵] adjusts the value for the step argument.<br>
 [Run] Moves into the execute program state. Also saves the program.<br>
 ˅ and ˄ (0709 and 0708 from http://www.scrollseek.com/wd/html_symbols_complete.html) indicate list continuation.  
