@@ -9,7 +9,7 @@ For consistency sake every screen has:
 * Left button (most likely) does not change the screen.  Prev button?
 * Right button changes the screen.  Next button?
 
-## Controls
+## User Input Gathering Controls
 Seems that we will need [push buttons](https://www.adafruit.com/products/1119) on left and right and a [5-way switch](https://www.adafruit.com/product/504) or a joystick in the middle.
 
 ## Direct Control Screen
