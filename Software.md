@@ -18,6 +18,8 @@ Command (optional) arguments include
 
 ## Dependencies
 The following libraries are used:
+ * (very limited use of) STL.  To make it work you need to jump through hoops as described [here](https://forum.pjrc.com/threads/23467-Using-std-vector).  Specifically
+ ** you need to add `-lstdc++`
  * AccelStepper for intelligent control of the stepper motor
  * ILI9341_t3 to communicate with the display - for better performance and APIs I use [blackketter's fork](https://github.com/blackketter/ILI9341_t3) of this library.
  * ILI9341_fonts for fonts
