@@ -1,5 +1,8 @@
 ## Architecture
-At the core is a command _interpreter_.  _Commands_ come from RAM today.  Later they will be serialized from file or serial port or from a remote location.
+At the core is a command _interpreter_.  A tiny windowing system was created to build GUI.
+
+### Command Interpreter
+_Commands_ come from RAM today.  Later they will be serialized from file or serial port or from a remote location.
 Interpreter operates on multiple _channels_.  Example of channels:
 * Pan
 * Tilt
@@ -15,6 +18,10 @@ Command (optional) arguments include
  * duration
  * speed
  * position
+
+### Nano Window System
+
+Created from scratch to offer rudimentary GUI.  Class hierarchy includes list box widget, screens, modal dialogs.  Relies on STL for collections.
 
 ## Dependencies
 The following libraries are used.  Kudos and my gratitude to the authors of these libraries.
