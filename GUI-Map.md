@@ -6,8 +6,8 @@ For consistency sake every screen has:
 * Title bar - with title and common icons, e.g. for wireless connection and battery status
 * Screen-specific "client area"
 * At the bottom - labels for soft buttons
-* Left button (most likely) does not change the screen.  Prev button?
-* Right button changes the screen.  Next button?
+* Left button (most likely) works as Prev button.
+* Right button (most likely) works as Next button?
 
 ## User Input Gathering Controls
 Seems that we will need [push buttons](https://www.adafruit.com/products/1119) on left and right and a [5-way switch](https://www.adafruit.com/product/504) or a joystick in the middle.
@@ -20,12 +20,27 @@ Direct Control
   Pos:    -123       
   Speed:   123       
 Drop wpoints by middle click.
-[i] [←◆→] [WPoints]
+[Settings] [←◆→] [WPoints]
 ```
-[i] displays About screen.<br>
+[Settings] displays Settings screen.<br>
 [← →] adjusts pan.<br>
-[◆] Drops a way-point.<br>
+[◆] Pops up a way-point definition dialog.<br>
 [WPoints] moves into a way-points screen.<br>
+
+## Settings Screen
+Offers operator a way to change the global settings.  Operator can get to this screen from anywhere by a long press on left button.
+
+```
+Settings      
+  Pos:    -123       
+  Speed:   123       
+
+[ i ] [←◆→] [Control]
+```
+[ i ] displays About screen.<br>
+[← →] Adjusts settings.<br>
+[◆] Jumps to next setting.<br>
+[Control] moves back to the screen from where Control was invoked.<br>
 
 ## Way-Points Screen
 Lists the way-points. Allows user to select the way-point, move the camera to a corresponding position.  Allows user to remove a way-point.
