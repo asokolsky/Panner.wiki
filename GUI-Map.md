@@ -50,15 +50,12 @@ WayPoints
  >B:   123       
   C:   123       
 
-[Del/Ctrl] [↑◆↓] [Edit]
+[Ctrl] [↑◆↓] [Edit]
 ```
-[Del] Deletes currently selected way-point.<br>
-[Ctrl] Long click moves into direct control screen.<br>
-[↑↓] Selects a way-pont.<br>
-[◆] Moves camera into the position associated with a current waypoint.<br>
+[Ctrl] Moves back to direct control screen.<br>
+[↑↓] Selects a way-point.<br>
+[◆] Moves camera into the position associated with a current way-point.  Long click pops up a delete way-point confirmation.<br>
 [Edit] Moves into the edit program screen.
-
-There are a total of 12 way-points.  Upon startup they are initialized with values corresponding to 12 equidistant positions from 0° to 180°.
 
 ## Edit Program Screen
 Shows the list of program steps and offers opportunity to edit those.  Later such a program can be downloaded from SD card or from a remote terminal.  Name of the program can be displayed in a title bar.
