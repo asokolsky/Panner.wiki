@@ -6,6 +6,7 @@ Panner will be able to:
 * Execute a program edited in a previous step
 * Offer remote control facility
 * Offer remote program editor with facility to upload the program to the panner.
+* Control not only pan but also tilt and slide in the same manner.
 
 Continue reading about 
 * [Hardware](Hardware)
