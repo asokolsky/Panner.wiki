@@ -1,4 +1,4 @@
-## Dependencies
+
 The following libraries are used.  Kudos and my gratitude to the authors of these libraries.
 
 ### STL
