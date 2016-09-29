@@ -8,7 +8,7 @@ Panner will be able to:
 * Offer remote program editor with facility to upload the program to the panner.
 * Control not only pan but also tilt and slide in the same manner.
 
-To get an idea of what this product can do, start with reading an end-user-focused [Getting Started](GUI-Map).
+To get an idea of what this product can do, start with reading an end-user-focused [Getting Started](Getting-Started).
 
 Continue reading about 
 * [Hardware](Hardware)
