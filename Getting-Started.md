@@ -35,6 +35,18 @@ Here you have a rudimentary GUI for editing program steps or commands.  Commands
 To jump between the steps just press the joystick.<br>
 To increase/decrease value of the step argument press joystick up/down.
 
+A typical program would be a loop of moves between two way-points.
+
+Once the program is developed you press right soft button to execute it - and you get to a _Run Screen_
+
+## Run Screen
+
+Here you can see main attributes of the interpreter.<br>
+You can also _Pause_ the program or just _Stop_ it and get back to editing the program.
+
+## Pause Screen
+
+From here you can resume the program or just stop it and get back to editing i.
 
 
 
