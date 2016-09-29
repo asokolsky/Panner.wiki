@@ -1,6 +1,6 @@
 # Getting Started With Panner.  For End User.
 
-Once you power up the system you end up at the Direct Control Screen.  
+Once you power up the system you end up at the _Direct Control Screen._  
 
 ## Direct Control Screen
 
