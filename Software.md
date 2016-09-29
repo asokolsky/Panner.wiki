@@ -1,5 +1,6 @@
 ## Architecture
-At the core is a command _interpreter_.  A tiny windowing system was created to build GUI.
+At the core is a command _interpreter_.<br>
+A tiny windowing system was created to build GUI.
 
 ### Command Interpreter
 _Commands_ come from RAM today.  Later they will be serialized from file or serial port or from a remote location.
