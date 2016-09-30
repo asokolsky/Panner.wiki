@@ -13,4 +13,4 @@ To get an idea of what this product can do, start with reading an end-user-focus
 Continue reading about 
 * [Hardware](Hardware)
 * [GUI Map](GUI-Map)
-* [Software](Software)
+* [Software](Command-Interpreter)
