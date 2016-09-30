@@ -30,7 +30,7 @@ Once you happy with the way-points, press on the soft button marked Program.
 
 ## Program Editor
 
-Here you have a rudimentary GUI for editing program steps or commands.  Commands are by default non-blocking, meaning that by they are executed immediately and the program proceeds to the next step.  Read more about command interpreter [here](Software).
+Here you have a rudimentary GUI for editing program steps or commands.  Commands are by default non-blocking, meaning that by they are executed immediately and the program proceeds to the next step.  Read more about command interpreter [here](Command Interpreter).
 
 To jump between the steps just press the joystick.<br>
 To increase/decrease value of the step argument press joystick up/down.
