@@ -1,5 +1,5 @@
 
-The following libraries are used.  Kudos and my gratitude to the authors of these libraries.<br>
+The following libraries are used.  Kudos and my gratitude to the authors.<br>
 If unclear on how to install a library in your Arduino environment - [consult this document](https://www.arduino.cc/en/Guide/Libraries).
 
 ## STL
