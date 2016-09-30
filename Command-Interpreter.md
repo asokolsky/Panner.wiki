@@ -1,7 +1,5 @@
-## Architecture
-At the core is a command _interpreter_.<br>
-
-### Command Interpreter
+# Command Interpreter
+At the core is a command _interpreter_.
 _Commands_ come from RAM today.  Later they will be serialized from file or serial port or from a remote location.
 Interpreter operates on multiple _channels_.  Example of channels:
 * Pan
@@ -19,9 +17,9 @@ Command (optional) arguments include
  * speed
  * position
 
-## Commands Reference
+# Commands Reference
 
-### Channel Command - Pan
+## Channel Command - Pan
 
 Starts Pan to an absolute (or relative?) position.<br>
 Arguments:
@@ -29,25 +27,25 @@ Arguments:
 * Speed?
 
 
-### Control Command - Rest
+## Control Command - Rest
 Arguments:
 * duration
 
 Just rest doing nothing for this long.
 
-### Control Command - WaitForCompletion
+## Control Command - WaitForCompletion
 Arguments:
 * duration
 
 Wait for previously issued channel command to complete, then proceed with command interpretation.
 
-### Control Command - BeginLoop
+## Control Command - BeginLoop
 Begin the loop of commands until EndLoop command is encountered.
 
-### Control Command - EndLoop
+## Control Command - EndLoop
 Complete the loop started with BeginLoop.
 
-## Example of a Program
+# Example of a Program
 
 A fully automated autonomous panner could execute command like this:
 ~~~~
