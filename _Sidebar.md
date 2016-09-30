@@ -1,7 +1,7 @@
 User Documents<br>
  - [Getting Started](Getting-Started) 
 
-Developer Documents<br>
+Developer Documents
  - [About](About) 
  - [Hardware](Hardware)
  - [Libraries Used](Libraries-Used)
