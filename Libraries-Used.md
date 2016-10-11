@@ -14,8 +14,8 @@ The good news is, STL is already a part of Arduino toolchain and there is no nee
 `
 
 ## AccelStepper
-[AccelStepper](http://www.airspayce.com/mikem/arduino/AccelStepper/) is used for intelligent control of the stepper motor and comes with [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html), so there is no additional downloads required.<br>
-Correction: In order to for the project to compile you need to change line 464 of AccelStepper.h from "private:" to "protected:"
+[AccelStepper](http://www.airspayce.com/mikem/arduino/AccelStepper/) is used for intelligent control of the stepper motor and comes with [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html).  Unfortunately, the version bundled is buggy.  So, please do download and install the latest version (now 1.53) from http://www.airspayce.com/mikem/arduino/AccelStepper/.<br>
+In order to for the project to compile you need to change line 583 of AccelStepper.h from "private:" to "protected:"
 
 ## ILI9341_t3 and ILI9341_fonts
 This library is used for (fast) communication with the display and is bundled with Teensyduino.  However for better performance and APIs I use [blackketter's fork](https://github.com/blackketter/ILI9341_t3) of this library.  You will need to download and install it.<br>
