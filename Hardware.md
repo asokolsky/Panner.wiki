@@ -38,7 +38,7 @@ List of options for display libraries:
 
 
 ## Motors and Motor Controllers
-I use NEMA17 stepper motors with [TMC2100](http://www.trinamic.com/products/integrated-circuits/stepper-power-driver/tmc2100) stepper driver because it offers silent operation in its stealthChop mode.  Steppers offer fine control, are quiet, but require high voltage and may not be battery friendly.  
+I use NEMA17 stepper motors with [TMC2100](http://www.trinamic.com/products/integrated-circuits/stepper-power-driver/tmc2100) stepper driver because it offers silent operation in its [stealthChop](http://www.trinamic.com/technologies/stealthchop) mode.  Steppers offer fine control, are quiet, but require high voltage and may not be battery friendly.  
 
 DC Motors - cheap, low voltage, but noisy.  My favorite driver is [TB6612FNG](https://www.pololu.com/product/713) for low cost and efficiency.
 
