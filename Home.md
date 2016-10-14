@@ -1,4 +1,4 @@
-This is a work in progress.
+This is a work in progress.<br>
 [![Video](http://img.youtube.com/vi/R-g2kXEi9yU/0.jpg)](https://www.youtube.com/watch?v=R-g2kXEi9yU)
 
 Panner will be able to:
