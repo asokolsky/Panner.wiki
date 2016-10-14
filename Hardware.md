@@ -1,14 +1,17 @@
 ## Controller
-Should be:
+I use [Teensy](https://www.pjrc.com/teensy/) 3.2 because it is:
 * relatively powerful
-* modern 3.3V vs 5V logic level
-* Breadboard friendly
-* Low power draw desired but not mandatory
+* uses modern 3.3V not 5V logic level
+* is breadboard friendly
+* Low power draw was desired but not mandatory - teensy draws about 50mA when idling - pretty high.
 
-Thus [Teensy](https://www.pjrc.com/teensy/) 3.2 was chosen.  Another alternative - Arduino MKR1000 - not tested.
+Another alternative - Arduino MKR1000 - not tested.
 
 ## Display
-List the options for display hardware:
+
+I use ILI9341 2.2" TFT SPI display because is has an optimized teensy library.  I do miss hardware supported scroll (absent in landscape mode).  But I think I can live without it.  I prefer hardware buttons as opposed to touch-screen.  As to the library I went for performance.  [ILI9341_t3 is optimized for teensy](https://www.pjrc.com/store/display_ili9341.html) and supports nice fonts.  Furthermore, its [fork by blackketter](https://github.com/blackketter/ILI9341_t3), has improved text rendering behavior and APIs which I found indispensable.  So that's what I use!
+
+I considered other options:
 
 |Brand	|Controller	|Display	|Colors	|Diagonal |Xres	|Yres |Interface |Input	|$ |
 | ----- |:------------- |:------------- | ----- | ------- | --- | --- | -------- | ---- | --- |
@@ -33,13 +36,11 @@ List of options for display libraries:
 |[Adafruit-GFX](https://github.com/adafruit/Adafruit-GFX-Library) |Color, Mono|Very Wide|
 |[ILI9341_t3](https://github.com/PaulStoffregen/ILI9341_t3)|Color|Singular|
 
-ILI9341 2.2" seems to be the best trade-off given an optimized teensy library.  I do miss hardware supported scroll (absent in landscape mode).  But I think I can live without it.  I prefer hardware buttons as opposed to touch-screen.  As to the library I went for performance.  [ILI9341_t3 is optimized for teensy](https://www.pjrc.com/store/display_ili9341.html) and supports nice fonts.  Furthermore, its [fork by blackketter](https://github.com/blackketter/ILI9341_t3), has improved text rendering behavior and APIs which I found indispensable.  So that's what I use!
 
 ## Motors and Motor Controllers
+I use NEMA17 stepper motors with [TMC2100](http://www.trinamic.com/products/integrated-circuits/stepper-power-driver/tmc2100) stepper driver because it offers silent operation in its stealthChop mode.  Steppers offer fine control, are quiet, but require high voltage and may not be battery friendly.  
+
 DC Motors - cheap, low voltage, but noisy.  My favorite driver is [TB6612FNG](https://www.pololu.com/product/713) for low cost and efficiency.
-
-Steppers - fine control, quiet, but require high voltage, may not be battery friendly.  I will try to use [TMC2100](http://www.trinamic.com/products/integrated-circuits/stepper-power-driver/tmc2100) for its stealthChop mode.
-
 
 ## Power Supply
 External brick power supply.
