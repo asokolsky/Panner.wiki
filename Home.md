@@ -1,4 +1,5 @@
 This is a work in progress.
+[![Video](http://img.youtube.com/vi/R-g2kXEi9yU/0.jpg)](https://www.youtube.com/watch?v=R-g2kXEi9yU)
 
 Panner will be able to:
 * Offer operator direct control over the video camera in real time
