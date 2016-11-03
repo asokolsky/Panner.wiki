@@ -48,6 +48,10 @@ Tested NEMA17 motor with 1.8 degree step in stealthChop mode.  At low speed (bel
 
 DC Motors - cheap, low voltage, but noisy.  My favorite driver is [TB6612FNG](https://www.pololu.com/product/713) for low cost and efficiency.
 
+## PCB
+
+Schematics and PCB files are available [here](https://easyeda.com/asokolsky/Panner-OohztL3lD).
+
 ## Power Supply
 External brick power supply.
 Option to power from 18650s
