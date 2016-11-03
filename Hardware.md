@@ -5,11 +5,15 @@ I use [Teensy](https://www.pjrc.com/teensy/) 3.2 because it is:
 * is breadboard friendly
 * Low power draw was desired but not mandatory - teensy draws about 50mA when idling - pretty high.
 
-Another alternative - Arduino MKR1000 - not tested.
+I [cut the jumper between VIN VUSB on the Teensy 3.2 board](https://learn.adafruit.com/animated-electronic-eyes-using-teensy-3-1/wiring#power) to make it programmable while external power is connected.
+
+Another alternative controller - Arduino MKR1000 - not tested.
 
 ## Display
 
-I use ILI9341 2.2" TFT SPI display because is has an optimized teensy library.  I do miss hardware supported scroll (absent in landscape mode).  But I think I can live without it.  I prefer hardware buttons as opposed to touch-screen.  As to the library I went for performance.  [ILI9341_t3 is optimized for teensy](https://www.pjrc.com/store/display_ili9341.html) and supports nice fonts.  Furthermore, its [fork by blackketter](https://github.com/blackketter/ILI9341_t3), has improved text rendering behavior and APIs which I found indispensable.  So that's what I use!
+I use ILI9341 2.2" TFT SPI display because is has an optimized teensy library.  I power it from a 3.3V produced by teensy, so jumper J1 should be closed.
+
+I do miss hardware supported scroll (absent in landscape mode).  But I think I can live without it.  I prefer hardware buttons as opposed to touch-screen.  As to the library I went for performance.  [ILI9341_t3 is optimized for teensy](https://www.pjrc.com/store/display_ili9341.html) and supports nice fonts.  Furthermore, its [fork by blackketter](https://github.com/blackketter/ILI9341_t3), has improved text rendering behavior and APIs which I found indispensable.  So that's what I use!
 
 I considered other options:
 
