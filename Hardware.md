@@ -42,7 +42,9 @@ List of options for display libraries:
 
 
 ## Motors and Motor Controllers
-I use NEMA17 stepper motors with [TMC2100](http://www.trinamic.com/products/integrated-circuits/stepper-power-driver/tmc2100) stepper driver because it offers silent operation in its [stealthChop](http://www.trinamic.com/technologies/stealthchop) mode.  Steppers offer fine control, are quiet, but require high voltage and may not be battery friendly. 
+I use NEMA17 stepper motors with [TMC2100](http://www.trinamic.com/products/integrated-circuits/stepper-power-driver/tmc2100) stepper driver because it offers silent operation in its [stealthChop](http://www.trinamic.com/technologies/stealthchop) mode.  Steppers offer fine control, are quiet, but require high voltage and may not be battery friendly.
+
+Alternative to consider: [LV8729V](http://www.onsemi.com/PowerSolutions/product.do?id=LV8729V)
 
 Tested NEMA17 motor with 1.8 degree step in stealthChop mode.  At low speed (below 20) I observe vibration.  I will try 0.9 degree motor and will try to lower the voltage in an attempt to avoid vibration.
 
