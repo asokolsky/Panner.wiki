@@ -24,7 +24,7 @@ I considered other options:
 |	 |ST7565R	|       |Mono	|       |128 	|64	|SPI	|n/a	         |$10 |
 |	 |ILI9341	|TFT	|65K?	|2.2	|320	|240	|SPI	|n/a	         |$7 |
 |	 |ILI9341	|TFT	|262K/65K|2.4	|320	|240	|SPI	|n/a	         |$9|
-|	 |OLED	        |Mono	|       |1.3	|128	|64	|I2C	|n/a	         |$5|
+|	 |OLED SSD1306  |Mono	|       |1.3	|128	|64	|I2C	|n/a	         |$5|
 |        |ST7735S	|TFT	|65K	|1.8	|160	|128	|SPI	|n/a	|$4|
 |Nokia 5110 |PCD8544    |LCD	|Mono   |	|84	|48	|SPI	|n/a	|$2|
 
