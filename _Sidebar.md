@@ -4,6 +4,7 @@ User Documents<br>
 Developer Documents
  - [About](About) 
  - [Hardware](Hardware)
+ - [Hardware BOM](Hardware)
  - [Libraries Used](Libraries-Used)
  - [Command Interpreter](Command Interpreter) 
  - [GUI Map](GUI-Map) 
