@@ -27,7 +27,9 @@
 |100uF x 10V|	1|C2| aa | $.1 |
 |100uF x 35V|	1|C3| aa | $.1 |
 |Assorted male and female .1" headers| Some|aa|$1|
+|18650 batteries|4|[AliExpress](https://www.aliexpress.com/wholesale?catId=0&initiative_id=SB_20161118113159&SearchText=Panasonic+18650+4pcs)|$20|
+|4x18650 batteries case|1|[AliExpress](https://www.aliexpress.com/item/4x18650-Li-ion-Battery-Storage-Plastic-Clip-Holder-Case-Box-8-Pin-Contact-Black-3-7V/32542313202.html?spm=2114.01010208.3.11.O8uQ3u&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10068_10084_10083_10080_10082_10081_10060_10061_10062_10056_10055_10037_10054_10033_10059_10032_10078_10079_10077_10073_10100_10096_10070_10052_423_10050_424_10051,searchweb201603_1&btsid=3c51a8c2-e228-4a41-8a29-524d84ca32cb)|$20|
  
-Power supply: 19V 5A brick or a 4x18650 batteries in a [holder](https://www.aliexpress.com/item/4x18650-Li-ion-Battery-Storage-Plastic-Clip-Holder-Case-Box-8-Pin-Contact-Black-3-7V/32542313202.html?spm=2114.01010208.3.11.O8uQ3u&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10068_10084_10083_10080_10082_10081_10060_10061_10062_10056_10055_10037_10054_10033_10059_10032_10078_10079_10077_10073_10100_10096_10070_10052_423_10050_424_10051,searchweb201603_1&btsid=3c51a8c2-e228-4a41-8a29-524d84ca32cb)
+
 
 
