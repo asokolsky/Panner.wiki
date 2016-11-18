@@ -26,7 +26,7 @@
 |100uF x 10V|	1|C2| aa | $.1 |
 |200uF x 35V|	1|C1| aa | $.1 |
 |100uF x 35V|	1|C3| aa | $.1 |
-|Also assorted male and female .1" headers| Some|aa|$1|
+|Assorted male and female .1" headers| Some|aa|$1|
  
 
 
