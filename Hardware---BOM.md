@@ -3,6 +3,7 @@
 
 | Item | Qty | URL | Estimated $ |
 | ---- |:--- |:--- | ----------- |
-|Teensy 3.2| 1| https://www.pjrc.com/store/teensy32.html | $20 |
+|Teensy 3.2| 1| [PJRC](https://www.pjrc.com/store/teensy32.html)  | $20 |
+|Silent Step Stick| 3| [AliExpress](https://www.aliexpress.com/item/5PCS-StepStick-MKS-TMC2100-stepper-motor-driver-ultra-silent-excellent-stability-and-protection-superior-performance/32678118280.html?spm=2114.01010208.3.2.zlJT8f&ws_ab_test=searchweb0_0,searchweb201602_3_10065_10068_10084_10083_10080_10082_10081_10060_10061_10062_10056_10055_10037_10054_10033_10059_10032_10078_10079_10077_10073_10100_10096_10070_10052_423_10050_424_10051,searchweb201603_1&btsid=8c44d376-c4a8-4595-8097-6a1ab1f51843) | $30 |
 
 
