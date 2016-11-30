@@ -5,9 +5,7 @@ I use [Teensy](https://www.pjrc.com/teensy/) 3.2 because it is:
 * is breadboard friendly
 * Low power draw was desired but not mandatory - teensy draws about 50mA when idling - pretty high.
 
-I [cut the jumper between VIN](https://learn.adafruit.com/animated-electronic-eyes-using-teensy-3-1/wiring#power) [VUSB on the Teensy 3.2 board](https://github.com/TomWhitwell/RadioMusic/wiki/Preparing-the-Teensy-3.1#cut-the-usb-power-trace).
-
-to make it programmable while external power is connected.
+I [cut the jumper between VIN](https://learn.adafruit.com/animated-electronic-eyes-using-teensy-3-1/wiring#power) [VUSB on the Teensy 3.2 board](https://github.com/TomWhitwell/RadioMusic/wiki/Preparing-the-Teensy-3.1#cut-the-usb-power-trace) to make it programmable while external power is connected.
 
 Another alternative controller - Arduino MKR1000 - not tested.
 
