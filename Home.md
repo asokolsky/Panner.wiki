@@ -17,3 +17,7 @@ Continue reading about
 * [Hardware](Hardware)
 * [GUI Map](GUI-Map)
 * [Software](Command-Interpreter)
+
+Michael Kovler reuses this hardware platform for photo-related activities, such as panoramas, timelapses, etc.
+Check out [his work here](https://github.com/kovlerm/Photo-Panner).
+
