@@ -11,4 +11,4 @@ Developer Documents
  - [GUI Implementation](GUI-Implementation) 
 
 Marketing
- - [About](About) 
+ - [Competitive Landscape](Competitive-Landscape) 
