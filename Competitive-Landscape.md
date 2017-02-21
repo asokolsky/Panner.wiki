@@ -26,7 +26,7 @@ MocoBus - cheap CAT5/6 RJ45 cables!  Very good read on [Interconnects](http://su
 
 Simple stepper drivers must be enough for silent operation!
 
-[Libraries](https://github.com/DynamicPerception/OMLibraries/)are GPLed!
+[Libraries](https://github.com/DynamicPerception/OMLibraries/) are GPLed!
 
 # More
 [Jay Burlage, Founder, CEO at Dynamic Perception LLC.](https://www.linkedin.com/in/jay-burlage/)
