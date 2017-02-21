@@ -22,7 +22,7 @@ Seems that the main usage scenario is for DP to set the equipment, connect lapto
 
 # Impressions
 
-MocoBus - cheap CAT5/6 RJ45 cables!  Very good read on [Interconnects](http://support.dynamicperception.com/hc/en-us/articles/201506435-MocoBus-Interconnects).  MoCoBus - combination of RS485 (on pins 1 and 2), some serial +5V TTL and 12V power supply (max 600mA).
+MoCoBus uses cheap CAT5/6 RJ45 cables!  Very good read on [Interconnects](http://support.dynamicperception.com/hc/en-us/articles/201506435-MocoBus-Interconnects). Hardware level is a combination of RS485 (on pins 1 and 2), some serial +5V TTL and 12V power supply (max 600mA).  [Protocol](http://legacy.dynamicperception.com/sites/default/files/libdox/OMAVR/mocobus.html) resembles LANC!
 
 Simple stepper drivers must be enough for silent operation!
 
