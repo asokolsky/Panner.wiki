@@ -17,11 +17,16 @@ Now supports up to 3 steppers (A4983 drivers), 2 [MocoBus](http://support.dynami
 # Software - Graffik 2.0
 [Main Page](http://learn.dynamicperception.com/graffik2#graffik-20-1)
 
+Seems that the main usage scenario is for DP to set the equipment, connect laptop and program the whole enchilada.  Does this work in the filed?  For high end maybe, but for a fast-paced event?
+
+
 # Impressions
 
 MocoBus - cheap CAT5/6 RJ45 cables!  Very good read on [Interconnects](http://support.dynamicperception.com/hc/en-us/articles/201506435-MocoBus-Interconnects).  MoCoBus - combination of RS485 (on pins 1 and 2), some serial +5V TTL and 12V power supply (max 600mA).
 
 Simple stepper drivers must be enough for silent operation!
+
+[Libraries](https://github.com/DynamicPerception/OMLibraries/)are GPLed!
 
 # More
 [Jay Burlage, Founder, CEO at Dynamic Perception LLC.](https://www.linkedin.com/in/jay-burlage/)
