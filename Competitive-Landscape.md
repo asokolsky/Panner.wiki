@@ -14,19 +14,14 @@ I am excited to learn about RS485! Very neat standard!
 
 Now supports up to 3 steppers (A4983 drivers), 2 [MocoBus](http://support.dynamicperception.com/hc/en-us/articles/201810630-What-is-the-MocoBus-) connectors, 2 camera connectors for shutter/focus - its 3/32" not 2.5mm!, BLE112 Bluetooth Module.  Based on AT90USB1287 CPU (8-bit AVR Microcontroller, 128KB Flash, 64-pin, USB Controller)!
 
-
-
-
 # Software - Graffik 2.0
 [Main Page](http://learn.dynamicperception.com/graffik2#graffik-20-1)
 
 # Impressions
 
-RJ45 connectors for MocoBus cables - I like cheap cables!
-MoCoBus - combination of 
+MocoBus - cheap CAT5/6 RJ45 cables!  Very good read on [Interconnects](http://support.dynamicperception.com/hc/en-us/articles/201506435-MocoBus-Interconnects).  MoCoBus - combination of RS485 (on pins 1 and 2), some serial +5V TTL and 12V power supply (max 600mA).
+
 Simple stepper drivers must be enough for silent operation!
-
-
 
 # More
 [Jay Burlage, Founder, CEO at Dynamic Perception LLC.](https://www.linkedin.com/in/jay-burlage/)
