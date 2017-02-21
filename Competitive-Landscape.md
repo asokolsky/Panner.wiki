@@ -1,4 +1,4 @@
-Bumped today into [Dynamic Perception](http://dynamicperception.com) products.  Very interesting combination of hardware and software.  They are also on GitHub [here](https://github.com/DynamicPerception).  Below are my notes listing some PROs/CONs.
+Bumped today into [Dynamic Perception](http://dynamicperception.com) products.  Very interesting combination of hardware and software.  They are also on GitHub [here](https://github.com/DynamicPerception).  Below are my notes.
 
 # Hardware - nanoMoCo
 
@@ -12,10 +12,22 @@ I am excited to learn about RS485! Very neat standard!
 
 [Buy here](http://www.dynamicperception.com/Digital-NMX-timelapse-and-video-motion-controller-p/dp-nmx1.htm) and  [fully speced here](https://github.com/DynamicPerception/NMX_3-Axis_Hardware).
 
+Now supports up to 3 steppers (A4983 drivers), 2 [MocoBus](http://support.dynamicperception.com/hc/en-us/articles/201810630-What-is-the-MocoBus-) connectors, 2 camera connectors for shutter/focus - its 3/32" not 2.5mm!, BLE112 Bluetooth Module.  Based on AT90USB1287 CPU (8-bit AVR Microcontroller, 128KB Flash, 64-pin, USB Controller)!
+
+
+
 
 # Software - Graffik 2.0
+[Main Page](http://learn.dynamicperception.com/graffik2#graffik-20-1)
+
+# Impressions
+
+RJ45 connectors for MocoBus cables - I like cheap cables!
+MoCoBus - combination of 
+Simple stepper drivers must be enough for silent operation!
 
 
 
+# More
+[Jay Burlage, Founder, CEO at Dynamic Perception LLC.](https://www.linkedin.com/in/jay-burlage/)
 
-# Pearls
