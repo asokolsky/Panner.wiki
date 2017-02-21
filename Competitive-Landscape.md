@@ -28,6 +28,8 @@ Simple stepper drivers must be enough for silent operation!
 
 [Libraries](https://github.com/DynamicPerception/OMLibraries/) are GPLed!
 
+I found no reference to remote control.  I am not even clear how Bluetooth is being used.
+
 # More
 [Great source of information - need to read](http://forum.timescapes.org/phpBB3/viewforum.php?f=37&sid=a7d29003472e36c64330382f3c9bd8b6)
 
