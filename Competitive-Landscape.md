@@ -17,7 +17,7 @@ Now supports up to 3 steppers (A4983 drivers), 2 [MocoBus](http://support.dynami
 # Software - Graffik 2.0
 [Main Page](http://learn.dynamicperception.com/graffik2#graffik-20-1)
 
-Seems that the main usage scenario is for DP to set the equipment, connect laptop and program the whole enchilada.  Does this work in the filed?  For high end maybe, but for a fast-paced event?
+Seems that the main usage scenario is for DP to set the equipment, connect laptop and program the whole enchilada.  Does this work in the field?  For high end maybe, but for a fast-paced event?
 
 
 # Impressions
@@ -29,5 +29,6 @@ Simple stepper drivers must be enough for silent operation!
 [Libraries](https://github.com/DynamicPerception/OMLibraries/) are GPLed!
 
 # More
+[Great source of information - need to read](http://forum.timescapes.org/phpBB3/viewforum.php?f=37&sid=a7d29003472e36c64330382f3c9bd8b6)
 [Jay Burlage, Founder, CEO at Dynamic Perception LLC.](https://www.linkedin.com/in/jay-burlage/)
 
